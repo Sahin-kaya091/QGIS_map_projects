@@ -1,2 +1,5 @@
 # QGIS_map_projects
+
 This project includes detailed map rendering studies of Turkey and surrounding countries, performed using QGIS.
+
+These QGIS projects are created by combining bands obtained from both OSM map data and Sentinel-2 satellite data. In this project, the SR (Super Resolution) module was used to process and increase the resolution of Sentinel-2 data. The bands used in the satellite data are B04, B03, and B02, and these bands have been adjusted to have the same color band even if they were acquired on different days, for color consistency. Maps were created using data from Argis and OSM open-source maps, designed to work locally in an offline environment. The SAS Planet application was used to download the open-source maps. Within the project, you can see the label files I created for the maps, containing city, district, and country names, in the label_places section; the images of the maps I created in the map_pictures section; and the superresolution_motor section, which I am still developing for use in these maps.
